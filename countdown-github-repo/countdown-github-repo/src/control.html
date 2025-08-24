@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>倒计时控制面板</title>
+  <link rel="stylesheet" href="../styles/control.css" />
+</head>
+<body>
+  <header>
+    <h1>倒计时控制面板</h1>
+    <button id="add">新增倒计时</button>
+    <label class="inline">
+      <input type="checkbox" id="passthrough" checked>
+      悬浮层点击穿透
+    </label>
+  </header>
+
+  <main>
+    <ul id="list"></ul>
+  </main>
+
+  <footer>
+    <small>双击项目可编辑；右侧菜单可删除。</small>
+  </footer>
+
+  <script type="module" src="control.js"></script>
+</body>
+</html>

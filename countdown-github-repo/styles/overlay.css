@@ -1,0 +1,25 @@
+@keyframes glow { from { filter: drop-shadow(0 0 0px rgba(0,0,0,0.2)); } to { filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35)); } }
+
+:root { --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+html, body { margin: 0; padding: 0; background: transparent; }
+#container {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+}
+.timer {
+  background: rgba(255,255,255,0.92);
+  border-radius: 14px;
+  padding: 8px 12px;
+  font-family: var(--font);
+  user-select: none;
+  cursor: default;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+.timer.dark {
+  background: rgba(20,20,20,0.72);
+  color: #f2f2f2;
+}
+.timer .name { font-weight: 700; font-size: 14px; }
+.timer .remaining { font-size: 22px; letter-spacing: 0.5px; }
+.timer.soon .remaining { color: #d0021b; font-weight: 800; }

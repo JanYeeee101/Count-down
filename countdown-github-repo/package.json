@@ -1,0 +1,34 @@
+{
+  "name": "countdown-overlay",
+  "version": "1.0.0",
+  "description": "透明悬浮多倒计时",
+  "main": "main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron-store": "^9.0.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.example.countdownoverlay",
+    "productName": "Countdown Overlay",
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "artifactName": "${productName} ${version} ${arch}.${ext}"
+    }
+  }
+}
